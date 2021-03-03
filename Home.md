@@ -20,7 +20,7 @@ Discord bot that send content of questions and possible answers for tests on tes
 The most important informations the bot:
 
 - bot does not send the answers to the tests, only the content of the questions and answers
-- bot is not invisible, the teacher sees it as an empty field in the results, but if it is not familiar with technology, it won't understand that, example <https://i.imgur.com/B9fE0gP.png>
+- bot is not invisible
 - if there is an open question in the test, the answer to which is required, the bot will stop
 
 ## Commands
